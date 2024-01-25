@@ -1,6 +1,6 @@
 [how to add your work](#how-to-add-your-work)
 
-- Sibyl Li: [Code](https://github.com/sibylsiboo/sdv-student/blob/main/coding-exercises/coding%20foundation/index.html) and [Webpage](https://sibylsiboo.github.io/sdv-student/coding-exercises/coding%20foundation/)(YOUR-PAGES-URL-HERE)
+- Sibyl Li: [Code](https://github.com/sibylsiboo/sdv-student/blob/main/coding-exercises/coding%20foundation/index.html) and [Webpage](https://sibylsiboo.github.io/sdv-student/coding-exercises/coding%20foundation/)
 - YOUR-NAME-HERE: [Code](YOUR-CODE-URL-HERE) and [Webpage](YOUR-PAGES-URL-HERE)
 - YOUR-NAME-HERE: [Code](YOUR-CODE-URL-HERE) and [Webpage](YOUR-PAGES-URL-HERE)
 - YOUR-NAME-HERE: [Code](YOUR-CODE-URL-HERE) and [Webpage](YOUR-PAGES-URL-HERE)
